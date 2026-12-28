@@ -331,6 +331,10 @@
         {
             "team_abbr": "TOR",
             "team_name": "Toronto Maple Leafs",
+            "head_coach": {
+                "name": "Gerard Gallant",
+                "hired_date": "2026-12-28"
+            },
             "general_manager": {
                 "name": "John Chayka",
                 "hired_date": "2026-05-03"
