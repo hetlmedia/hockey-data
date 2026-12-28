@@ -331,10 +331,6 @@
         {
             "team_abbr": "TOR",
             "team_name": "Toronto Maple Leafs",
-            "head_coach": {
-                "name": "Jim Hiller",
-                "hired_date": "2026-06-17"
-            },
             "general_manager": {
                 "name": "John Chayka",
                 "hired_date": "2026-05-03"
